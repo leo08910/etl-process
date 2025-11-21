@@ -1,4 +1,5 @@
 import pandas as pd
+import os
 
 # Extraer datos de CSV
 def extract_data(file_path):
@@ -23,4 +24,9 @@ def extract_data(file_path):
 # Ejemplo de uso
 file_path = 'etl/data/productos.csv'
 data = extract_data(file_path)
+
 print(data)
+
+base_path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # sube de /scripts a /etl a raíz
+output_path = os.path.join(base_path, "data/transformed-data", "int_productos.csv")
+data.to_csv(output_path, index=False)

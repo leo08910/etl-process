@@ -1,0 +1,15 @@
+﻿CodigoTienda;Descripcion;fk_id_Direccion;fk_id_TipoTienda
+1;ElectroShop Online;13;1
+2;Tienda Central;14;2
+3;Outlet Norte;15;2
+4;ElectroShop Sur;16;2
+5;Tienda Premium;17;2
+6;ElectroShop Oeste;18;2
+7;Tienda Express;19;1
+8;ElectroShop Este;20;2
+9;Tienda Online Plus;21;1
+10;ElectroShop California;22;2
+11;Tienda Norte;23;2
+12;Outlet Sur;24;3
+13;ElectroShop Norte;25;2
+14;Desconocido;26;1

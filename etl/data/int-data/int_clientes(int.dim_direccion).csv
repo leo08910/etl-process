@@ -1,0 +1,13 @@
+﻿id_direccion;Direccion;fk_id_localidad
+1;Avenida Siempre Viva 123;1
+2;Calle Falsa 456;2
+3;Calle Principal 789;3
+4;Bulevar Central 1010;4
+5;Avenida Espacial 2020;5
+6;Torre Stark 3030;6
+7;Mansión Wayne 4040;7
+8;Calle de la Oficina 5050;8
+9;Ruta 6060;9
+10;Avenida Innovación 7070;10
+11;Calle Peligro 666;11
+12;Avenida Perdida 999;1

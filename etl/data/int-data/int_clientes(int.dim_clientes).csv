@@ -1,0 +1,13 @@
+﻿CodCliente;RazonSocial;Telefono;Mail;fk_id_direccion
+1;ACME Corp;123456789;contacto@acmecorp.com;1
+2;Globex Corporation;987654321;ventas@globex.com;2
+3;Initech;456123789;soporte@initech.com;3
+4;Umbrella Corp;321654987;info@umbrella.com;4
+5;Weyland-Yutani;159753486;contact@weylandyutani.com;5
+6;Stark Industries;852456123;contact@starkindustries.com;6
+7;Wayne Enterprises;963852741;contact@wayneenterprises.com;7
+8;Dunder Mifflin;741852963;sales@dundermifflin.com;8
+9;Pied Piper;789456123;info@piedpiper.com;9
+10;Hooli;321987654;contact@hooli.com;10
+11;Biohazard Inc;789321654;info@biohazard.com;11
+12;Desconocido;654987321;ventas@unknown.com;12

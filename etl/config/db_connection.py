@@ -1,10 +1,14 @@
 import pyodbc
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
 
 def get_db_connection():
-    server = 'DESKTOP-0OLM93H\\SQLEXPRESS01'  
-    database = 'DW_DataShop'  
-    driver = 'ODBC Driver 17 for SQL Server'  
-
+    server = os.environ.get('SERVER')
+    database = os.environ.get('DATABASE')
+    driver = os.environ.get('DRIVER')
+     
     connection_string = (
         f'DRIVER={{{driver}}};'
         f'SERVER={server};'

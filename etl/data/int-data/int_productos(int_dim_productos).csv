@@ -1,0 +1,15 @@
+﻿CodigoProducto;Descripcion;id_Categoria;id_Marca;PrecioCosto;PrecioVentaSugerido
+1;"Televisor LED 55""";1;1;400.0;500.0
+2;Lavadora 8kg;2;2;350.0;450.0
+3;Refrigerador Doble Puerta;2;3;600.0;750.0
+4;Microondas 20L;2;4;80.0;100.0
+5;Aspiradora Sin Bolsa;2;5;200.0;250.0
+6;Licuadora 600W;2;6;50.0;70.0
+7;Home Theater 5.1;3;7;150.0;200.0
+8;"Computadora Portatil 15""";4;8;500.0;650.0
+9;"Tablet 10""";3;9;300.0;400.0
+10;Smartwatch;3;10;120.0;150.0
+11;phone;3;1;120.0;150.0
+12;"Televisor LED 55""";1;Desconocido;400.0;500.0
+13;Lavadora 10kg;2;2;650.0;650.0
+14;Refrigerador Simple Puerta;2;3;500.0;500.0

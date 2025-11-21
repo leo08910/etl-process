@@ -1,0 +1,13 @@
+﻿id_localidad;Localidad;CP;fk_id_provincia
+1;Springfield;62701;1
+2;Shelbyville;62705;1
+3;Capital City;62710;1
+4;Raccoon City;62715;1
+5;Sevastopol;99901;2
+6;New York;10001;3
+7;Gotham City;7001;4
+8;Scranton;18501;5
+9;Palo Alto;94301;6
+10;San Francisco;94101;6
+11;Desconocido;62720;1
+12;Desconocido;Desconocido;1
